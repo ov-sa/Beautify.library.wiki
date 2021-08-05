@@ -1,4 +1,4 @@
-## ━ Getting Started
+## ━ How to get started?
 * You need to know how to use Lua & Debug scripts.
 * Presuming you have installed the library, this page guides you on how to get started with the framework!
 * Download & Install your preferred code IDE [VS Code (Recommended)](https://code.visualstudio.com/download).
