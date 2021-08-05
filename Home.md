@@ -21,9 +21,11 @@
 * Deep-Nesting Support
 * Necessary UI APIs
 
+💎**CONSIDER [SPONSORING](https://ko-fi.com/ovileamriam) US TO SUPPORT THE DEVELOPMENT.**
+
 ## Installation
 1. Head over to [Beautify Library](https://github.com/OvileAmriam/MTA-Beautify-Library/) and '**Clone**' the repository.
-2. Drag and drop the **[Library]** folder into your `YourMTAFolder\server\mods\deathmatch\resources`
-3. Type `refresh` in the console to load the library
+2. Drag and drop the **[Library]** folder into your `YourMTAFolder\server\mods\deathmatch\resources`.
+3. Type `refresh` in the console to load the library.
 4. Type `start beautify_library` in the console and the library shall be successfully started.
 5. Head over to [Getting Started](#) to know about the usage.
