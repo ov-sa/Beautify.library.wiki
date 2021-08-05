@@ -7,7 +7,7 @@
 * [Discord Community](http://discord.gg/sVCnxPW)
 
 ## Elements
-* [Window](#)
+* [Window](https://github.com/OvileAmriam/MTA-Beautify-Library/wiki/Window)
 * [Gridlist](#)
 * [Button](#)
 * [Label](#)
