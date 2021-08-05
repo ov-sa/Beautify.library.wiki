@@ -53,3 +53,6 @@ for i, j in ipairs(dummyRowDatas) do
     end
 end
 ```
+
+## ━ How to get the API Names?
+**Head over to the sidebar under `Elements` section and dive into the element you wish the retrieve the API of.**
