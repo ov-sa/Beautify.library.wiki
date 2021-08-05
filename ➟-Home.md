@@ -10,7 +10,8 @@
 * You need to not ask the Developer(s) for support on how to run the clearly stated instructions in the Documentation.
 * You can approach on our [Discord Community](http://discord.gg/sVCnxPW) for further queries/reports.
 
-## Features
+## ━ Features
+💎**CONSIDER [SPONSORING](https://ko-fi.com/ovileamriam) US TO SUPPORT THE DEVELOPMENT.**
 * Completely Open-Source
 * Procedure Oriented Programming
 * Resource-Scoped Elements
@@ -19,9 +20,7 @@
 * Deep-Nesting Support
 * Necessary UI APIs
 
-💎**CONSIDER [SPONSORING](https://ko-fi.com/ovileamriam) US TO SUPPORT THE DEVELOPMENT.**
-
-## Installation
+## ━ Installation
 1. Head over to [Beautify Library](https://github.com/OvileAmriam/MTA-Beautify-Library/) and '**Clone**' the repository.
 2. Drag and drop the **[Library]** folder into your `YourMTAFolder\server\mods\deathmatch\resources`.
 3. Type `refresh` in the console to load the library.
