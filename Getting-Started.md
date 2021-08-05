@@ -16,7 +16,7 @@ loadstring(beautify)()
 **Since you have initialized and imported **Beautify's** module, you can invoke APIs now as below:**
 ```lua
 -- Creates a centered window & sets it draggable 
-local sX = sX/1366; sY = sY/768;
+local sX = sX; sY = sY;
 local window_width, window_height = 700, 378
 local createdWindow = beautify.window.createWindow((sX - window_width)/2, (sY - window_height)/2, window_width, window_height, "My First Window", nil, false)
 beautify.generic.setUIDraggable(createdWindow, true)
