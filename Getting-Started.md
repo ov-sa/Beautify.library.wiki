@@ -47,7 +47,7 @@ local dummyRowDatas = {
 
 for i, j in ipairs(dummyRowDatas) do
     local rowIndex = beautify.gridlist.addGridlistRow(createdGridlist)
-    beautify.gridlist.setGridlistRowData(createdGridlist, rowIndex, 1, tostring(countGridlistRows(createdGridlist)))
+    beautify.gridlist.setGridlistRowData(createdGridlist, rowIndex, 1, tostring(beautify.gridlist.countGridlistRows(createdGridlist)))
     for k, v in pairs(j) do
         beautify.gridlist.setGridlistRowData(createdGridlist, rowIndex, k, tostring(v))
     end
