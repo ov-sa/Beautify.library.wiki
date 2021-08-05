@@ -21,11 +21,3 @@
 * Deep-Nesting Support
 * Necessary UI APIs
 
-## References
-* [Releases](https://github.com/OvileAmriam/MTA-Beautify-Library/releases)
-* [Templates](#)
-* [Examples](#)
-* [Discord Community](http://discord.gg/sVCnxPW)
-
-## Documentations
-
