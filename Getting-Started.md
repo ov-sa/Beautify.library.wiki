@@ -13,7 +13,7 @@ loadstring(beautify)()
 ```
 
 ## ━ How to Invoke the APIs?
-**Since you have initialized and imported **Beautify's** module, you can invoke APIs as below:**
+**Since you have initialized and imported **Beautify's** module, you can invoke APIs now as below:**
 ```lua
 -- Creates a centered window & sets it draggable 
 local sX = sX/1366; sY = sY/768;
