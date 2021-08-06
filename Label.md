@@ -164,3 +164,21 @@ alignment getLabelHorizontalAlignment(label)
 local resultState = beautify.label.getLabelHorizontalAlignment(createdLabel)
 print(resultState)
 ```
+
+## ━ setLabelVerticalAlignment
+Sets the vertical alignment of your label.
+### **Syntax:**
+```lua
+state setLabelVerticalAlignment(label, alignment)
+```
+##### _**#Counterpart: [getLabelVerticalAlignment](https://github.com/OvileAmriam/MTA-Beautify-Library/wiki/Label#-getLabelVerticalAlignment)**_
+- ### **Parameters:**
+  - **label** (_element_) : Label element you wish to set the vertical alignment of.
+  - **alignment** (_string_) : Vertical alignment of the label (Top/Center/Bottom).
+- ### **Returns:**
+  - **state** (_bool_) : Execution state.
+- ### **Example:**
+```lua
+local resultState = beautify.label.setLabelVerticalAlignment(createdLabel, "center")
+print(tostring(resultState))
+```
