@@ -12,6 +12,7 @@
 * [removeGridlistColumn](https://github.com/OvileAmriam/MTA-Beautify-Library/wiki/Gridlist#-removeGridlistColumn)
 * [setGridlistColumnName](https://github.com/OvileAmriam/MTA-Beautify-Library/wiki/Gridlist#-setGridlistColumnName)
 * [getGridlistColumnName](https://github.com/OvileAmriam/MTA-Beautify-Library/wiki/Gridlist#-getGridlistColumnName)
+* [countGridlistRows](https://github.com/OvileAmriam/MTA-Beautify-Library/wiki/Gridlist#-countGridlistRows)
 ***
 
 ## ━ createGridlist
@@ -126,4 +127,20 @@ name getGridlistColumnName(gridlist, column)
 ```lua
 local columnName= beautify.gridlist.getGridlistColumnName(createdGridlist, 1)
 print(columnName)
+```
+
+## ━ countGridlistRows
+Counts and retrieves number of rows within your gridlist.
+### **Syntax:**
+```lua
+count countGridlistRows(gridlist)
+```
+- ### **Parameters:**
+  - **gridlist** (_element_) : Gridlist element you wish to retrieve the row count of.
+- ### **Returns:**
+  - **count** (_int_) : Number of rows.
+- ### **Example:**
+```lua
+local totalRows = beautify.gridlist.countGridlistRows(createdGridlist)
+print(totalRows )
 ```
