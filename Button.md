@@ -6,7 +6,11 @@
   - **Allowed Children:** -
 
 ## ━ Types:
-  - [`default`](#)
+  - **Default**
+    - **Type:** `default`
+    - **Additional Parameters:**
+      - **width** (_float_) : Absolute width of the button.
+      - **height** (_float_) : Absolute height of the button.
 
 ## ━ APIs:
 * [createButton](https://github.com/OvileAmriam/MTA-Beautify-Library/wiki/Button#-createButton)
@@ -27,7 +31,7 @@ button createButton(text, x, y, type, ...Template_Parameters..., [parent = nil],
   - **parent** (_element_) : Supported parent element to use as a container for the button. (_Optional_)
   - **postGUI** (_bool_) : States whether the UI will be drawn below/over CEGUI. (_Optional_)
 - ### **Returns:**
-  - **button** (_element_) : Created window element.
+  - **button** (_element_) : Created button element.
 - ### **Example:**
 ```lua
 local sX, sY = guiGetScreenSize()
