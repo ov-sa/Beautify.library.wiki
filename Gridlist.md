@@ -10,6 +10,7 @@
 * [countGridlistColumns](https://github.com/OvileAmriam/MTA-Beautify-Library/wiki/Gridlist#-countGridlistColumns)
 * [addGridlistColumn](https://github.com/OvileAmriam/MTA-Beautify-Library/wiki/Gridlist#-addGridlistColumn)
 * [removeGridlistColumn](https://github.com/OvileAmriam/MTA-Beautify-Library/wiki/Gridlist#-removeGridlistColumn)
+* [setGridlistColumnName](https://github.com/OvileAmriam/MTA-Beautify-Library/wiki/Gridlist#-setGridlistColumnName)
 ***
 
 ## ━ createGridlist
@@ -88,5 +89,23 @@ state removeGridlistColumn(gridlist, column)
 - ### **Example:**
 ```lua
 local resultState = beautify.gridlist.removeGridlistColumn(createdGridlist, 1)
+print(tostring(resultState))
+```
+
+## ━ setGridlistColumnName
+Sets existing column's name within your gridlist.
+### **Syntax:**
+```lua
+state setGridlistColumnName(gridlist, column, name)
+```
+- ### **Parameters:**
+  - **gridlist** (_element_) : Gridlist element you wish to remove the column from.
+  - **column** (_int_) : Index of the column you wish to update.
+  - **name** (_string_) : Name of the column.
+- ### **Returns:**
+  - **state** (_bool_) : Execution state.
+- ### **Example:**
+```lua
+local resultState = beautify.gridlist.setGridlistColumnName(createdGridlist, 1, "Serial")
 print(tostring(resultState))
 ```
