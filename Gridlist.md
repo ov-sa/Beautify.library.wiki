@@ -250,3 +250,19 @@ state setGridlistSelection(gridlist, row)
 local resultState = beautify.gridlist.setGridlistSelection(createdGridlist, 1)
 print(tostring(resultState))
 ```
+
+## ━ getGridlistSelection
+Retrieves selected row from your gridlist.
+### **Syntax:**
+```lua
+row getGridlistSelection(gridlist)
+```
+- ### **Parameters:**
+  - **gridlist** (_element_) : Gridlist element you wish to select the row of.
+- ### **Returns:**
+  - **row** (_int_) : Index of the selected row.
+- ### **Example:**
+```lua
+local resultState = beautify.gridlist.getGridlistSelection(createdGridlist)
+print(resultState)
+```
