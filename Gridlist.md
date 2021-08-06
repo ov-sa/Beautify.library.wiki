@@ -7,12 +7,12 @@
 
 ## ━ APIs:
 * [createGridlist](https://github.com/OvileAmriam/MTA-Beautify-Library/wiki/Gridlist#-createGridlist)
-
+* [countGridlistColumns](https://github.com/OvileAmriam/MTA-Beautify-Library/wiki/Gridlist#-countGridlistColumns)
 ***
 
 ## ━ createGridlist
 Creates a new blank gridlist which can be further used to list your datas.
-### **Syntax:** 
+### **Syntax:**
 ```lua
 gridlist createGridlist(x, y, width, height, [parent = nil], [postGUI = false])
 ```
@@ -34,4 +34,20 @@ local createdGridlist = beautify.gridlist.createGridlist(0, 0, window_width, win
 beautify.setUIDraggable(createdWindow, true)
 beautify.setUIVisible(createdWindow, true)
 beautify.setUIVisible(createdGridlist, true)
+```
+
+## ━ countGridlistColumns
+Counts and retrieves number of columns within your gridlist.
+### **Syntax:**
+```lua
+count countGridlistColumns(gridlist)
+```
+- ### **Parameters:**
+  - **gridlist** (_element_) : Gridlist element you wish to retrieve the column count of.
+- ### **Returns:**
+  - **count** (_int_) : Number of columns.
+- ### **Example:**
+```lua
+local totalColumns = beautify.gridlist.countGridlistColumns(createdGridlist)
+print(totalColumns)
 ```
