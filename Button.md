@@ -29,7 +29,7 @@ button createButton(text, x, y, type, ...Template_Parameters..., [parent = nil],
   - **type** (_string_) : Type of button.
   - **Template_Parameters** : Refer to [Button Types](#).
   - **parent** (_element_) : Supported parent element to use as a container for the button. (_Optional_)
-  - **postGUI** (_bool_) : States whether the UI will be drawn below/over CEGUI. (_Optional_)
+  - **postGUI** (_bool_) : State whether the UI will be drawn below/over CEGUI. (_Optional_)
 - ### **Returns:**
   - **button** (_element_) : Created button element.
 - ### **Example:**
