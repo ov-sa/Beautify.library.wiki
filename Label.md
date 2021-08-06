@@ -78,3 +78,19 @@ text getLabelText(label)
 local labelText = beautify.label.getLabelText(createdLabel)
 print(labelText)
 ```
+
+## ━ clearLabelColor
+Clears overridden color of your label.
+### **Syntax:**
+```lua
+state clearLabelColor(label)
+```
+- ### **Parameters:**
+  - **label** (_element_) : Label element you wish to clear the overrode color of.
+- ### **Returns:**
+  - **state** (_bool_) : Execution state.
+- ### **Example:**
+```lua
+local resultState = beautify.label.clearLabelColor(createdLabel)
+print(tostring(resultState))
+```
