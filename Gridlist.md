@@ -22,7 +22,7 @@ gridlist createGridlist(x, y, width, height, [parent = nil], [postGUI = false])
   - **width** (_float_) : Absolute width of the gridlist.
   - **height** (_float_) : Absolute height of the gridlist.
   - **parent** (_element_) : Supported parent element to use as a container for the gridlist. (_Optional_)
-  - **postGUI** (_bool_) : States whether the UI will be drawn below/over CEGUI. (_Optional_)
+  - **postGUI** (_bool_) : State whether the UI will be drawn below/over CEGUI. (_Optional_)
 - ### **Returns:**
   - **gridlist** (_element_) : Created gridlist element.
 - ### **Example:**
