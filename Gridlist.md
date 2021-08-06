@@ -112,7 +112,7 @@ print(tostring(resultState))
 ```
 
 ## ━ getGridlistColumnName
-Retrieves specified column's name within your gridlist.
+Retrieves specified column's name from your gridlist.
 ### **Syntax:**
 ```lua
 name getGridlistColumnName(gridlist, column)
