@@ -14,6 +14,7 @@
 * [getGridlistColumnName](https://github.com/OvileAmriam/MTA-Beautify-Library/wiki/Gridlist#-getGridlistColumnName)
 * [countGridlistRows](https://github.com/OvileAmriam/MTA-Beautify-Library/wiki/Gridlist#-countGridlistRows)
 * [addGridlistRow](https://github.com/OvileAmriam/MTA-Beautify-Library/wiki/Gridlist#-addGridlistRow)
+* [removeGridlistRow](https://github.com/OvileAmriam/MTA-Beautify-Library/wiki/Gridlist#-removeGridlistRow)
 ***
 
 ## ━ createGridlist
@@ -161,4 +162,21 @@ row addGridlistRow(gridlist)
 local rowIndex1 = beautify.gridlist.addGridlistRow(createdGridlist)
 local rowIndex2 = beautify.gridlist.addGridlistRow(createdGridlist)
 local rowIndex3 = beautify.gridlist.addGridlistRow(createdGridlist)
+```
+
+## ━ removeGridlistRow
+Removes specified row from your gridlist.
+### **Syntax:**
+```lua
+state removeGridlistRow(gridlist, row)
+```
+- ### **Parameters:**
+  - **gridlist** (_element_) : Gridlist element you wish to remove the row from.
+  - **row** (_int_) : Index of the row you wish to remove.
+- ### **Returns:**
+  - **state** (_bool_) : Execution state.
+- ### **Example:**
+```lua
+local resultState = beautify.gridlist.removeGridlistRow(createdGridlist, 1)
+print(tostring(resultState))
 ```
