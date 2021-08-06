@@ -146,6 +146,7 @@ Counts and retrieves number of rows within your gridlist.
 ```lua
 count countGridlistRows(gridlist)
 ```
+##### _**#Counterpart: [countGridlistColumns](https://github.com/OvileAmriam/MTA-Beautify-Library/wiki/Gridlist#-countGridlistColumns)**_
 - ### **Parameters:**
   - **gridlist** (_element_) : Gridlist element you wish to retrieve the row count of.
 - ### **Returns:**
