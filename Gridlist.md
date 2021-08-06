@@ -9,6 +9,7 @@
 * [createGridlist](https://github.com/OvileAmriam/MTA-Beautify-Library/wiki/Gridlist#-createGridlist)
 * [countGridlistColumns](https://github.com/OvileAmriam/MTA-Beautify-Library/wiki/Gridlist#-countGridlistColumns)
 * [addGridlistColumn](https://github.com/OvileAmriam/MTA-Beautify-Library/wiki/Gridlist#-addGridlistColumn)
+* [removeGridlistColumn](https://github.com/OvileAmriam/MTA-Beautify-Library/wiki/Gridlist#-removeGridlistColumn)
 ***
 
 ## ━ createGridlist
@@ -71,4 +72,21 @@ local columnIndex1 = beautify.gridlist.addGridlistColumn(createdGridlist, "S.No"
 local columnIndex2 = beautify.gridlist.addGridlistColumn(createdGridlist, "Name", 250)
 local columnIndex3 = beautify.gridlist.addGridlistColumn(createdGridlist, "Country", 100)
 local columnIndex4 = beautify.gridlist.addGridlistColumn(createdGridlist, "Rank", 250)
+```
+
+## ━ removeGridlistColumn
+Removes existing column from your gridlist.
+### **Syntax:**
+```lua
+state removeGridlistColumn(gridlist, column)
+```
+- ### **Parameters:**
+  - **gridlist** (_element_) : Gridlist element you wish to remove the column from.
+  - **column** (_int_) : Index of the column you wish to remove.
+- ### **Returns:**
+  - **state** (_bool_) : Execution state.
+- ### **Example:**
+```lua
+local resultState = beautify.gridlist.removeGridlistColumn(createdGridlist, 1)
+print(tostring(resultState))
 ```
