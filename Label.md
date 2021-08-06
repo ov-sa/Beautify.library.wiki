@@ -161,8 +161,8 @@ alignment getLabelHorizontalAlignment(label)
   - **alignment** (_string_) : Horizontal alignment of the label.
 - ### **Example:**
 ```lua
-local resultState = beautify.label.getLabelHorizontalAlignment(createdLabel)
-print(resultState)
+local labelHorizontalAlignment = beautify.label.getLabelHorizontalAlignment(createdLabel)
+print(labelHorizontalAlignment)
 ```
 
 ## ━ setLabelVerticalAlignment
@@ -196,6 +196,6 @@ alignment getLabelVerticalAlignment(label)
   - **alignment** (_string_) : Vertical alignment of the label.
 - ### **Example:**
 ```lua
-local resultState = beautify.label.getLabelVerticalAlignment(createdLabel)
-print(resultState)
+local labelVerticalAlignment = beautify.label.getLabelVerticalAlignment(createdLabel)
+print(labelVerticalAlignment)
 ```
