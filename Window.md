@@ -27,7 +27,7 @@ window createWindow(x, y, width, height, title, [parent = nil], [postGUI = false
   - **height** (_float_) : Absolute height of the window.
   - **title** (_string_) : Title of the window.
   - **parent** (_element_) : Supported parent element to use as a container for the window. (_Optional_)
-  - **postGUI** (_bool_) : States whether the UI will be drawn below/over CEGUI. (_Optional_)
+  - **postGUI** (_bool_) : State whether the UI will be drawn below/over CEGUI. (_Optional_)
 - ### **Returns:**
   - **window** (_element_) : Created window element.
 - ### **Example:**
