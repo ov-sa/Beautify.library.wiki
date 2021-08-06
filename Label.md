@@ -112,3 +112,20 @@ state setLabelColor(label, color)
 local resultState = beautify.label.setLabelColor(createdLabel, {255, 0, 0, 255})
 print(tostring(resultState))
 ```
+
+## ━ getLabelColor
+Retrieves the color of your label.
+### **Syntax:**
+```lua
+color getLabelColor(label, color)
+```
+##### _**#Counterpart: [setLabelColor](https://github.com/OvileAmriam/MTA-Beautify-Library/wiki/Label#-setLabelColor)**_
+- ### **Parameters:**
+  - **label** (_element_) : Label element you wish to set the color of.
+- ### **Returns:**
+  - **color** (_table_) : Table containing color of the label.
+- ### **Example:**
+```lua
+local labelColor = beautify.label.getLabelColor(createdLabel)
+print(toJSON(labelColor))
+```
