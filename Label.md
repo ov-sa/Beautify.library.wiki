@@ -7,7 +7,6 @@
 
 ## ━ APIs:
 * [createLabel](https://github.com/OvileAmriam/MTA-Beautify-Library/wiki/Label#-createLabel)
-
 * [setLabelText](https://github.com/OvileAmriam/MTA-Beautify-Library/wiki/Label#-setLabelText)
 * [getLabelText](https://github.com/OvileAmriam/MTA-Beautify-Library/wiki/Label#-getLabelText)
 * [clearLabelColor](https://github.com/OvileAmriam/MTA-Beautify-Library/wiki/Label#-clearLabelColor)
