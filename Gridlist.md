@@ -11,6 +11,7 @@
 * [addGridlistColumn](https://github.com/OvileAmriam/MTA-Beautify-Library/wiki/Gridlist#-addGridlistColumn)
 * [removeGridlistColumn](https://github.com/OvileAmriam/MTA-Beautify-Library/wiki/Gridlist#-removeGridlistColumn)
 * [setGridlistColumnName](https://github.com/OvileAmriam/MTA-Beautify-Library/wiki/Gridlist#-setGridlistColumnName)
+* [getGridlistColumnName](https://github.com/OvileAmriam/MTA-Beautify-Library/wiki/Gridlist#-getGridlistColumnName)
 ***
 
 ## ━ createGridlist
@@ -76,7 +77,7 @@ local columnIndex4 = beautify.gridlist.addGridlistColumn(createdGridlist, "Rank"
 ```
 
 ## ━ removeGridlistColumn
-Removes existing column from your gridlist.
+Removes specified column from your gridlist.
 ### **Syntax:**
 ```lua
 state removeGridlistColumn(gridlist, column)
@@ -93,13 +94,13 @@ print(tostring(resultState))
 ```
 
 ## ━ setGridlistColumnName
-Sets existing column's name within your gridlist.
+Sets specified column's name within your gridlist.
 ### **Syntax:**
 ```lua
 state setGridlistColumnName(gridlist, column, name)
 ```
 - ### **Parameters:**
-  - **gridlist** (_element_) : Gridlist element you wish to remove the column from.
+  - **gridlist** (_element_) : Gridlist element you wish to update the column name of.
   - **column** (_int_) : Index of the column you wish to update.
   - **name** (_string_) : Name of the column.
 - ### **Returns:**
@@ -108,4 +109,21 @@ state setGridlistColumnName(gridlist, column, name)
 ```lua
 local resultState = beautify.gridlist.setGridlistColumnName(createdGridlist, 1, "Serial")
 print(tostring(resultState))
+```
+
+## ━ getGridlistColumnName
+Retrieves specified column's name within your gridlist.
+### **Syntax:**
+```lua
+name getGridlistColumnName(gridlist, column)
+```
+- ### **Parameters:**
+  - **gridlist** (_element_) : Gridlist element you wish to retrieve the column name of.
+  - **column** (_int_) : Index of the column you wish to retrive the name of.
+- ### **Returns:**
+  - **name** (_string_) : Name of the column.
+- ### **Example:**
+```lua
+local columnName= beautify.gridlist.getGridlistColumnName(createdGridlist, 1)
+print(columnName)
 ```
