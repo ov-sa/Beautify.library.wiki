@@ -78,5 +78,5 @@ text getButtonText(button)
 - ### **Example:**
 ```lua
 local buttonText = beautify.button.getButtonText(createdButton)
-print(buttonText )
+print(buttonText)
 ```
