@@ -1,7 +1,18 @@
 ## ━ Element Reference: **window**
 
+## ━ Properties:
+  - **Reference:** `window`
+  - **isDraggable:** `true`
+  - **Allowed Children:**
+     - `gridlist`
+     - `button`
+     - `label`
+     - `slider`
+
+## ━ APIs:
+* [createWindow](https://github.com/OvileAmriam/MTA-Beautify-Library/wiki/Window#-createwindow)
 ## ━ createWindow
-API for creating a new blank window which can be further used as a container for other elements.
+Creates a new blank window which can be further used as a container for other elements.
 ### **Syntax:** 
 ```lua
 window createWindow(x, y, width, height, title, [parent = nil], [postGUI = false])
