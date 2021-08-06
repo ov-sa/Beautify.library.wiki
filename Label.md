@@ -139,11 +139,28 @@ state setLabelHorizontalAlignment(label, alignment)
 ##### _**#Counterpart: [getLabelHorizontalAlignment](https://github.com/OvileAmriam/MTA-Beautify-Library/wiki/Label#-getLabelHorizontalAlignment)**_
 - ### **Parameters:**
   - **label** (_element_) : Label element you wish to set the horizontal alignment of.
-  - **alignment** (_string_) : Horizontal alignment of you label (Left/Center/Right).
+  - **alignment** (_string_) : Horizontal alignment of the label (Left/Center/Right).
 - ### **Returns:**
   - **state** (_bool_) : Execution state.
 - ### **Example:**
 ```lua
 local resultState = beautify.label.setLabelHorizontalAlignment(createdLabel, "center")
 print(tostring(resultState))
+```
+
+## ━ getLabelHorizontalAlignment
+Retrieves the horizontal alignment of your label.
+### **Syntax:**
+```lua
+alignment getLabelHorizontalAlignment(label)
+```
+##### _**#Counterpart: [setLabelHorizontalAlignment](https://github.com/OvileAmriam/MTA-Beautify-Library/wiki/Label#-setLabelHorizontalAlignment)**_
+- ### **Parameters:**
+  - **label** (_element_) : Label element you wish to retrieve the horizontal alignment of.
+- ### **Returns:**
+  - **alignment** (_string_) : Horizontal alignment of the label.
+- ### **Example:**
+```lua
+local resultState = beautify.label.getLabelHorizontalAlignment(createdLabel)
+print(resultState)
 ```
