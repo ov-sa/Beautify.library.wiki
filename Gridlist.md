@@ -13,6 +13,7 @@
 * [setGridlistColumnName](https://github.com/OvileAmriam/MTA-Beautify-Library/wiki/Gridlist#-setGridlistColumnName)
 * [getGridlistColumnName](https://github.com/OvileAmriam/MTA-Beautify-Library/wiki/Gridlist#-getGridlistColumnName)
 * [countGridlistRows](https://github.com/OvileAmriam/MTA-Beautify-Library/wiki/Gridlist#-countGridlistRows)
+* [addGridlistRow](https://github.com/OvileAmriam/MTA-Beautify-Library/wiki/Gridlist#-addGridlistRow)
 ***
 
 ## ━ createGridlist
@@ -143,4 +144,21 @@ count countGridlistRows(gridlist)
 ```lua
 local totalRows = beautify.gridlist.countGridlistRows(createdGridlist)
 print(totalRows )
+```
+
+## ━ addGridlistRow
+Adds new row to your gridlist.
+### **Syntax:**
+```lua
+row addGridlistRow(gridlist)
+```
+- ### **Parameters:**
+  - **gridlist** (_element_) : Gridlist element you wish to add the row in.
+- ### **Returns:**
+  - **row** (_int_) : Added row's index.
+- ### **Example:**
+```lua
+local rowIndex1 = beautify.gridlist.addGridlistRow(createdGridlist)
+local rowIndex2 = beautify.gridlist.addGridlistRow(createdGridlist)
+local rowIndex3 = beautify.gridlist.addGridlistRow(createdGridlist)
 ```
