@@ -215,10 +215,10 @@ beautify.gridlist.setGridlistRowData(createdGridlist, 3, 4, "CEO")
 ```
 
 ## ━ getGridlistRowData
-Sets specified row's data within your gridlist.
+Retrieves specified row's data from your gridlist.
 ### **Syntax:**
 ```lua
-data getGridlistRowData(gridlist, row, column, data)
+data getGridlistRowData(gridlist, row, column)
 ```
 - ### **Parameters:**
   - **gridlist** (_element_) : Gridlist element you wish to retrieve the row data of.
