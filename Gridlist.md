@@ -17,6 +17,8 @@
 * [removeGridlistRow](https://github.com/OvileAmriam/MTA-Beautify-Library/wiki/Gridlist#-removeGridlistRow)
 * [setGridlistRowData](https://github.com/OvileAmriam/MTA-Beautify-Library/wiki/Gridlist#-setGridlistRowData)
 * [getGridlistRowData](https://github.com/OvileAmriam/MTA-Beautify-Library/wiki/Gridlist#-getGridlistRowData)
+* [setGridlistSelection](https://github.com/OvileAmriam/MTA-Beautify-Library/wiki/Gridlist#-setGridlistSelection)
+* [getGridlistSelection](https://github.com/OvileAmriam/MTA-Beautify-Library/wiki/Gridlist#-getGridlistSelection)
 ***
 
 ## ━ createGridlist
