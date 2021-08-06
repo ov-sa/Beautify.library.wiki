@@ -21,6 +21,6 @@ window createWindow(x, y, width, height, title, [parent = nil], [postGUI = false
 local sX, sY = guiGetScreenSize()
 local window_width, window_height = 600, 300
 local createdWindow = beautify.window.createWindow((sX - window_width)/2, (sY - window_height)/2, window_width, window_height, "My First Window", nil, false)
-beautify.generic.setUIDraggable(createdWindow, true)
-beautify.generic.setUIVisible(createdWindow, true)
+beautify.setUIDraggable(createdWindow, true)
+beautify.setUIVisible(createdWindow, true)
 ```
