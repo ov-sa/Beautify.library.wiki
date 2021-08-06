@@ -69,6 +69,7 @@ Adds new column to your gridlist.
 ```lua
 column addGridlistColumn(gridlist, name, width)
 ```
+##### **Counter-Part: [removeGridlistColumn](https://github.com/OvileAmriam/MTA-Beautify-Library/wiki/Gridlist#-removeGridlistColumn)**
 - ### **Parameters:**
   - **gridlist** (_element_) : Gridlist element you wish to add the column in.
   - **name** (_string_) : Name of the column.
@@ -89,6 +90,7 @@ Removes specified column from your gridlist.
 ```lua
 state removeGridlistColumn(gridlist, column)
 ```
+##### **Counter-Part: [addGridlistColumn](https://github.com/OvileAmriam/MTA-Beautify-Library/wiki/Gridlist#-addGridlistColumn)**
 - ### **Parameters:**
   - **gridlist** (_element_) : Gridlist element you wish to remove the column from.
   - **column** (_int_) : Index of the column you wish to remove.
@@ -106,6 +108,7 @@ Sets specified column's name within your gridlist.
 ```lua
 state setGridlistColumnName(gridlist, column, name)
 ```
+##### **Counter-Part: [getGridlistColumnName](https://github.com/OvileAmriam/MTA-Beautify-Library/wiki/Gridlist#-getGridlistColumnName)**
 - ### **Parameters:**
   - **gridlist** (_element_) : Gridlist element you wish to update the column name of.
   - **column** (_int_) : Index of the column you wish to update.
@@ -124,6 +127,7 @@ Retrieves specified column's name from your gridlist.
 ```lua
 name getGridlistColumnName(gridlist, column)
 ```
+##### **Counter-Part: [setGridlistColumnName](https://github.com/OvileAmriam/MTA-Beautify-Library/wiki/Gridlist#-setGridlistColumnName)**
 - ### **Parameters:**
   - **gridlist** (_element_) : Gridlist element you wish to retrieve the column name of.
   - **column** (_int_) : Index of the column you wish to retrieve the name of.
@@ -157,6 +161,7 @@ Adds new row to your gridlist.
 ```lua
 row addGridlistRow(gridlist)
 ```
+##### **Counter-Part: [removeGridlistRow](https://github.com/OvileAmriam/MTA-Beautify-Library/wiki/Gridlist#-removeGridlistRow)**
 - ### **Parameters:**
   - **gridlist** (_element_) : Gridlist element you wish to add the row in.
 - ### **Returns:**
@@ -174,6 +179,7 @@ Removes specified row from your gridlist.
 ```lua
 state removeGridlistRow(gridlist, row)
 ```
+##### **Counter-Part: [addGridlistRow](https://github.com/OvileAmriam/MTA-Beautify-Library/wiki/Gridlist#-addGridlistRow)**
 - ### **Parameters:**
   - **gridlist** (_element_) : Gridlist element you wish to remove the row from.
   - **row** (_int_) : Index of the row you wish to remove.
@@ -191,6 +197,7 @@ Sets specified row's data within your gridlist.
 ```lua
 state setGridlistRowData(gridlist, row, column, data)
 ```
+##### **Counter-Part: [getGridlistRowData](https://github.com/OvileAmriam/MTA-Beautify-Library/wiki/Gridlist#-getGridlistRowData)**
 - ### **Parameters:**
   - **gridlist** (_element_) : Gridlist element you wish to update the row data of.
   - **row** (_int_) : Index of the row you wish to update.
@@ -222,6 +229,7 @@ Retrieves specified row's data from your gridlist.
 ```lua
 data getGridlistRowData(gridlist, row, column)
 ```
+##### **Counter-Part: [setGridlistRowData](https://github.com/OvileAmriam/MTA-Beautify-Library/wiki/Gridlist#-setGridlistRowData)**
 - ### **Parameters:**
   - **gridlist** (_element_) : Gridlist element you wish to retrieve the row data of.
   - **row** (_int_) : Index of the row you wish to retrieve the data of.
@@ -240,6 +248,7 @@ Selects specified row from your gridlist.
 ```lua
 state setGridlistSelection(gridlist, row)
 ```
+##### **Counter-Part: [getGridlistSelection](https://github.com/OvileAmriam/MTA-Beautify-Library/wiki/Gridlist#-getGridlistSelection)**
 - ### **Parameters:**
   - **gridlist** (_element_) : Gridlist element you wish to select the row of.
   - **row** (_int_) : Index of the row you wish to be selected.
@@ -257,6 +266,7 @@ Retrieves selected row from your gridlist.
 ```lua
 row getGridlistSelection(gridlist)
 ```
+##### **Counter-Part: [setGridlistSelection](https://github.com/OvileAmriam/MTA-Beautify-Library/wiki/Gridlist#-setGridlistSelection)**
 - ### **Parameters:**
   - **gridlist** (_element_) : Gridlist element you wish to retrieve the selection of.
 - ### **Returns:**
