@@ -14,6 +14,8 @@
 
 ## ━ APIs:
 * [createButton](https://github.com/OvileAmriam/MTA-Beautify-Library/wiki/Button#-createButton)
+* [setButtonText](https://github.com/OvileAmriam/MTA-Beautify-Library/wiki/Button#-setButtonText)
+* [getButtonText](https://github.com/OvileAmriam/MTA-Beautify-Library/wiki/Button#-getButtonText)
 
 ***
 
@@ -42,4 +44,39 @@ beautify.setUIVisible(createdButton, true)
 addEventHandler("onClientUIClick", createdButton, function(key)
     print("You've clicked your button! (Key: "..key..")")
 end)
+```
+
+## ━ setButtonText
+Sets the text of your button.
+### **Syntax:**
+```lua
+state setButtonText(button, text)
+```
+##### _**#Counterpart: [getButtonText](https://github.com/OvileAmriam/MTA-Beautify-Library/wiki/Button#-getButtonText)**_
+- ### **Parameters:**
+  - **button** (_element_) : Button element you wish to set the text of.
+  - **text** (_string_) : Text of the button.
+- ### **Returns:**
+  - **state** (_bool_) : Execution state.
+- ### **Example:**
+```lua
+local resultState = beautify.button.setButtonText(createdButton, "My First Button #1")
+print(tostring(resultState))
+```
+
+## ━ getButtonText
+Retrieves the text of your button.
+### **Syntax:**
+```lua
+text getButtonText(button)
+```
+##### _**#Counterpart: [setButtonText](https://github.com/OvileAmriam/MTA-Beautify-Library/wiki/Button#-setButtonText)**_
+- ### **Parameters:**
+  - **button** (_element_) : Button element you wish to retrieve the text of.
+- ### **Returns:**
+  - **text** (_string_) : Text of the button.
+- ### **Example:**
+```lua
+local buttonText = beautify.button.getButtonText(createdButton)
+print(buttonText )
 ```
