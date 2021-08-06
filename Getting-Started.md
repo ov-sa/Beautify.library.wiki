@@ -19,8 +19,8 @@ loadstring(beautify)()
 local sX, sY = guiGetScreenSize()
 local window_width, window_height = 700, 378
 local createdWindow = beautify.window.createWindow((sX - window_width)/2, (sY - window_height)/2, window_width, window_height, "My First Window", nil, false)
-beautify.generic.setUIDraggable(createdWindow, true)
-beautify.generic.setUIVisible(createdWindow, true)
+beautify.setUIDraggable(createdWindow, true)
+beautify.setUIVisible(createdWindow, true)
 ```
 ```lua
 -- Creates a gridlist with some columns and adds it within the window created above
@@ -29,7 +29,7 @@ beautify.gridlist.addGridlistColumn(createdGridlist, "S.No", 75)
 beautify.gridlist.addGridlistColumn(createdGridlist, "Name", 250)
 beautify.gridlist.addGridlistColumn(createdGridlist, "Country", 100)
 beautify.gridlist.addGridlistColumn(createdGridlist, "Rank", 250)
-beautify.generic.setUIVisible(createdGridlist, true)
+beautify.setUIVisible(createdGridlist, true)
 ```
 ```lua
 -- Appends some rows from predefined table into the gridlist created above
