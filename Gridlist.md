@@ -258,7 +258,7 @@ Retrieves selected row from your gridlist.
 row getGridlistSelection(gridlist)
 ```
 - ### **Parameters:**
-  - **gridlist** (_element_) : Gridlist element you wish to select the row of.
+  - **gridlist** (_element_) : Gridlist element you wish to retrieve the selection of.
 - ### **Returns:**
   - **row** (_int_) : Index of the selected row.
 - ### **Example:**
