@@ -36,6 +36,6 @@ button createButton(text, x, y, type, ...Template_Parameters..., [parent = nil],
 ```lua
 local sX, sY = guiGetScreenSize()
 local button_width, button_height = 175, 24
-local createdButton = beautify.button.createButton("Button #1", (sX - button_width)/2, (sX - button_height)/2, "default", button_width, button_height, nil, false)
+local createdButton = beautify.button.createButton("Button #1", (sX - button_width)/2, (sY - button_height)/2, "default", button_width, button_height, nil, false)
 beautify.setUIVisible(createdButton, true)
 ```
