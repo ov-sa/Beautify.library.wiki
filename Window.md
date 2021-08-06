@@ -1,4 +1,4 @@
-## ━ Element Reference: **window**
+***
 
 ## ━ Properties:
   - **Reference:** `window`
@@ -11,6 +11,9 @@
 
 ## ━ APIs:
 * [createWindow](https://github.com/OvileAmriam/MTA-Beautify-Library/wiki/Window#-createwindow)
+
+***
+
 ## ━ createWindow
 Creates a new blank window which can be further used as a container for other elements.
 ### **Syntax:** 
