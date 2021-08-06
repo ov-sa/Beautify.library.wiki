@@ -45,7 +45,7 @@ beautify.setUIVisible(createdLabel , true)
 ```
 
 ## ━ setLabelText
-Sets text of your label.
+Sets the text of your label.
 ### **Syntax:**
 ```lua
 state setLabelText(label, text)
@@ -60,4 +60,21 @@ state setLabelText(label, text)
 ```lua
 local resultState = beautify.label.setLabelText(createdLabel, "My First Label #1")
 print(tostring(resultState))
+```
+
+## ━ getLabelText
+Retrieves the text of your label.
+### **Syntax:**
+```lua
+text getLabelText(label)
+```
+##### _**#Counterpart: [setLabelText](https://github.com/OvileAmriam/MTA-Beautify-Library/wiki/Label#-setLabelText)**_
+- ### **Parameters:**
+  - **label** (_element_) : Label element you wish to retrieve the text of.
+- ### **Returns:**
+  - **text** (_string_) : Text of the label.
+- ### **Example:**
+```lua
+local labelText = beautify.label.getLabelText(createdLabel)
+print(labelText)
 ```
