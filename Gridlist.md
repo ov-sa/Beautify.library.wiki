@@ -15,6 +15,7 @@
 * [countGridlistRows](https://github.com/OvileAmriam/MTA-Beautify-Library/wiki/Gridlist#-countGridlistRows)
 * [addGridlistRow](https://github.com/OvileAmriam/MTA-Beautify-Library/wiki/Gridlist#-addGridlistRow)
 * [removeGridlistRow](https://github.com/OvileAmriam/MTA-Beautify-Library/wiki/Gridlist#-removeGridlistRow)
+* [setGridlistRowData](https://github.com/OvileAmriam/MTA-Beautify-Library/wiki/Gridlist#-setGridlistRowData)
 ***
 
 ## ━ createGridlist
@@ -179,4 +180,35 @@ state removeGridlistRow(gridlist, row)
 ```lua
 local resultState = beautify.gridlist.removeGridlistRow(createdGridlist, 1)
 print(tostring(resultState))
+```
+
+## ━ setGridlistRowData
+Sets specified row's data within your gridlist.
+### **Syntax:**
+```lua
+state setGridlistRowData(gridlist, row, column, data)
+```
+- ### **Parameters:**
+  - **gridlist** (_element_) : Gridlist element you wish to update the column name of.
+  - **row** (_int_) : Index of the row you wish to update.
+  - **column** (_int_) : Index of the column you wish to update.
+  - **data** (_string_) : Data of row's column.
+- ### **Returns:**
+  - **state** (_bool_) : Execution state.
+- ### **Example:**
+```lua
+beautify.gridlist.setGridlistRowData(createdGridlist, 1, 1, "1")
+beautify.gridlist.setGridlistRowData(createdGridlist, 1, 2, "Tron")
+beautify.gridlist.setGridlistRowData(createdGridlist, 1, 3, "BH")
+beautify.gridlist.setGridlistRowData(createdGridlist, 1, 4, "CEO")
+
+beautify.gridlist.setGridlistRowData(createdGridlist, 2, 1, "2")
+beautify.gridlist.setGridlistRowData(createdGridlist, 2, 2, "Aviril")
+beautify.gridlist.setGridlistRowData(createdGridlist, 2, 3, "US")
+beautify.gridlist.setGridlistRowData(createdGridlist, 2, 4, "CEO")
+
+beautify.gridlist.setGridlistRowData(createdGridlist, 3, 1, "3")
+beautify.gridlist.setGridlistRowData(createdGridlist, 3, 2, "Mario")
+beautify.gridlist.setGridlistRowData(createdGridlist, 3, 3, "BH")
+beautify.gridlist.setGridlistRowData(createdGridlist, 3, 4, "CEO")
 ```
