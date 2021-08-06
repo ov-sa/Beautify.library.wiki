@@ -233,3 +233,20 @@ data getGridlistRowData(gridlist, row, column)
 local rowData = beautify.gridlist.getGridlistRowData(createdGridlist, 1, 2)
 print(rowData)
 ```
+
+## ━ setGridlistSelection
+Selects specified row from your gridlist.
+### **Syntax:**
+```lua
+state setGridlistSelection(gridlist, row)
+```
+- ### **Parameters:**
+  - **gridlist** (_element_) : Gridlist element you wish to select the row of.
+  - **row** (_int_) : Index of the row you wish to be selected.
+- ### **Returns:**
+  - **state** (_bool_) : Execution state.
+- ### **Example:**
+```lua
+local resultState = beautify.gridlist.setGridlistSelection(createdGridlist, 1)
+print(tostring(resultState))
+```
