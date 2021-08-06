@@ -43,3 +43,21 @@ local createdLabel = beautify.button.createButton("Label #1", (sX - label_width)
 beautify.setUIDisabled(createdLabel, true)
 beautify.setUIVisible(createdLabel , true)
 ```
+
+## ━ setLabelText
+Sets text of your label.
+### **Syntax:**
+```lua
+state setLabelText(label, text)
+```
+##### _**#Counterpart: [getLabelText](https://github.com/OvileAmriam/MTA-Beautify-Library/wiki/Label#-getLabelText)**_
+- ### **Parameters:**
+  - **label** (_element_) : Label element you wish to set the text of.
+  - **text** (_string_) : Text of the label.
+- ### **Returns:**
+  - **state** (_bool_) : Execution state.
+- ### **Example:**
+```lua
+local resultState = beautify.label.setLabelText(createdLabel, "My First Label #1")
+print(tostring(resultState))
+```
