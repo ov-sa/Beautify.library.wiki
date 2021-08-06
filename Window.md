@@ -4,7 +4,7 @@
 API for creating a new blank window which can be further used as a container for other elements.
 ### **Syntax:** 
 ```lua
-[window : element] createWindow(x : float, y : float, width : float, height : float, title : string, [parent = nil : element], [postGUI = false : bool])
+createWindow(x : float, y : float, width : float, height : float, title : string, [parent = nil : element], [postGUI = false : bool])
 ```
 - ### **Parameters:**
   - **x** : Absolute x position of the window within the container.
