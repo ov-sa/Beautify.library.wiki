@@ -16,6 +16,7 @@
 * [addGridlistRow](https://github.com/OvileAmriam/MTA-Beautify-Library/wiki/Gridlist#-addGridlistRow)
 * [removeGridlistRow](https://github.com/OvileAmriam/MTA-Beautify-Library/wiki/Gridlist#-removeGridlistRow)
 * [setGridlistRowData](https://github.com/OvileAmriam/MTA-Beautify-Library/wiki/Gridlist#-setGridlistRowData)
+* [getGridlistRowData](https://github.com/OvileAmriam/MTA-Beautify-Library/wiki/Gridlist#-getGridlistRowData)
 ***
 
 ## ━ createGridlist
@@ -123,7 +124,7 @@ name getGridlistColumnName(gridlist, column)
 ```
 - ### **Parameters:**
   - **gridlist** (_element_) : Gridlist element you wish to retrieve the column name of.
-  - **column** (_int_) : Index of the column you wish to retrive the name of.
+  - **column** (_int_) : Index of the column you wish to retrieve the name of.
 - ### **Returns:**
   - **name** (_string_) : Name of the column.
 - ### **Example:**
@@ -189,7 +190,7 @@ Sets specified row's data within your gridlist.
 state setGridlistRowData(gridlist, row, column, data)
 ```
 - ### **Parameters:**
-  - **gridlist** (_element_) : Gridlist element you wish to update the column name of.
+  - **gridlist** (_element_) : Gridlist element you wish to update the row data of.
   - **row** (_int_) : Index of the row you wish to update.
   - **column** (_int_) : Index of the column you wish to update.
   - **data** (_string_) : Data of row's column.
@@ -211,4 +212,22 @@ beautify.gridlist.setGridlistRowData(createdGridlist, 3, 1, "3")
 beautify.gridlist.setGridlistRowData(createdGridlist, 3, 2, "Mario")
 beautify.gridlist.setGridlistRowData(createdGridlist, 3, 3, "BH")
 beautify.gridlist.setGridlistRowData(createdGridlist, 3, 4, "CEO")
+```
+
+## ━ getGridlistRowData
+Sets specified row's data within your gridlist.
+### **Syntax:**
+```lua
+data getGridlistRowData(gridlist, row, column, data)
+```
+- ### **Parameters:**
+  - **gridlist** (_element_) : Gridlist element you wish to retrieve the row data of.
+  - **row** (_int_) : Index of the row you wish to retrieve the data of.
+  - **column** (_int_) : Index of the column you wish to retrieve the data of.
+- ### **Returns:**
+  - **data** (_string_) : Data of row's column.
+- ### **Example:**
+```lua
+local rowData = beautify.gridlist.getGridlistRowData(createdGridlist, 1, 2)
+print(rowData)
 ```
