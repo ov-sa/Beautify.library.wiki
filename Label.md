@@ -117,11 +117,11 @@ print(tostring(resultState))
 Retrieves the color of your label.
 ### **Syntax:**
 ```lua
-color getLabelColor(label, color)
+color getLabelColor(label)
 ```
 ##### _**#Counterpart: [setLabelColor](https://github.com/OvileAmriam/MTA-Beautify-Library/wiki/Label#-setLabelColor)**_
 - ### **Parameters:**
-  - **label** (_element_) : Label element you wish to set the color of.
+  - **label** (_element_) : Label element you wish to retrieve the color of.
 - ### **Returns:**
   - **color** (_table_) : Table containing color of the label.
 - ### **Example:**
